@@ -11,3 +11,13 @@ def hello() -> dict[str, str]:
 @app.get("/health")
 def health() -> dict[str, str]:
     return {"status": "ok"}
+
+@app.get("/greet/{name}")
+def greet(name: str) -> dict[str, str]:
+    return {
+        "message": f"Hello, {name}!",
+        "operation": "greet",
+        "status": "success",
+        "server": "FastAPI",
+        "deployment": "vercel",
+        }
