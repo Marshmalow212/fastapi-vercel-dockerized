@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    container_name: fastapi-simple-app
+    ports:
+      - "8001:8000"
+    restart: unless-stopped
